@@ -74,3 +74,4 @@ table.cmp td,table.cmp th{padding:10px 6px;border-bottom:1px solid var(--line);t
 .pass{border-radius:12px;overflow:hidden;border:1px solid var(--line)}
 .pass .top{background:var(--navy);color:#fff;padding:14px 16px}
 .pass .bd{padding:14px 16px;display:flex;gap:14px;align-items:center}
+.tag{font-size:12px;font-weight:600;background:var(--sky);color:var(--navy);padding:4px 10px;border-radius:12px}
